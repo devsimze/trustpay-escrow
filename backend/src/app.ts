@@ -14,6 +14,7 @@ import usersRouter from './modules/users/user.routes.js';
 import proposalsRouter from './modules/proposals/proposal.routes.js';
 import notificationsRouter from './modules/notifications/notification.routes.js';
 import messageRouter from './modules/messages/message.router.js';
+import disputesRouter from './modules/disputes/dispute.routes.js';
 import { redisCache } from './config/redis.js';
 
 export const app = express();
@@ -50,6 +51,7 @@ app.use('/api/milestones', milestonesRouter);
 app.use('/api/users', usersRouter);
 app.use('/api/proposals', proposalsRouter);
 app.use('/api/notifications', notificationsRouter);
+app.use('/api/disputes', disputesRouter);
 app.use('/api', messageRouter);
 
 // Health Check Endpoint
